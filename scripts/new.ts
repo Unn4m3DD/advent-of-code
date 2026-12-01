@@ -7,12 +7,12 @@ try {
   await mkdir(new URL(`../src/${year}/`, import.meta.url), { recursive: true });
   // Refuse to overwrite an existing day's solutions or inputs.
   await mkdir(dir);
-  await writeFile(new URL('solution.ts', dir), `export function part1(input: string): number | string | bigint | undefined {
+  await writeFile(new URL('solution.ts', dir), `export function part1(input: string): any {
   // TODO: solve part 1. Input is the original text, including its trailing newline.
   return undefined;
 }
 
-export function part2(input: string): number | string | bigint | undefined {
+export function part2(input: string): any {
   // TODO: solve part 2.
   return undefined;
 }
