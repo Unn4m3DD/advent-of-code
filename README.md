@@ -10,7 +10,7 @@ npm run day -- 1 --part 1
 npm run check
 ```
 
-Implement `part1(input)` and `part2(input)` in `src/2026/day01/solution.ts`. Each receives the input as a string, with whitespace preserved. Nothing solves or submits answers automatically.
+Implement `part1(input)` and `part2(input)` in `src/2026/day01/solution.ts`. Each receives the input as a string with one final line ending removed. All other whitespace is preserved. Nothing solves or submits answers automatically.
 
 ## Text imports
 
@@ -18,8 +18,7 @@ The included Node loader makes `.txt` files importable as strings; the npm comma
 
 ```ts
 import example from './example.txt';
-// Split or trim only as the puzzle requires.
-const lines = example.trimEnd().split(/\r?\n/);
+const lines = example.split(/\r?\n/);
 ```
 
 ## Add a day

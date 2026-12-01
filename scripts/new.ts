@@ -8,7 +8,7 @@ try {
   // Refuse to overwrite an existing day's solutions or inputs.
   await mkdir(dir);
   await writeFile(new URL('solution.ts', dir), `export function part1(input: string): any {
-  // TODO: solve part 1. Input is the original text, including its trailing newline.
+  // TODO: solve part 1. The text loader removes one final line ending.
   return undefined;
 }
 
