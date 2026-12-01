@@ -31,7 +31,7 @@ npm run day -- 1 --year 2025 --example
 
 This creates `solution.ts`, `solution.test.ts`, `example.txt`, and `input.txt`. Existing days are never overwritten. The default year is 2026; use `--year` for other years.
 
-Copy the puzzle's sample into `example.txt` and your personal input into `input.txt`. The local Day 1 files were populated during initial setup. Inputs and examples are ignored by Git, so a fresh clone must recreate those text files before running or testing. This keeps puzzle data out of the public repository.
+For each new day, copy the puzzle's sample into `example.txt` and your personal input into `input.txt`.
 
 ## Tests
 

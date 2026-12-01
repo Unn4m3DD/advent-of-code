@@ -4,6 +4,3 @@ dist/
 .env.*
 !.env.example
 .DS_Store
-# Keep Advent of Code inputs local, including puzzle examples.
-src/**/input.txt
-src/**/example*.txt
