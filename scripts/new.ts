@@ -19,12 +19,28 @@ export function part2(input: string): any {
 `);
   await writeFile(new URL('solution.test.ts', dir), `import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import example from './example.txt';
 import { part1, part2 } from './solution.ts';
 
-// Replace the expected answers and remove .skip as you implement each part.
-test.skip('part 1 example', () => assert.equal(part1(example), 0));
-test.skip('part 2 example', () => assert.equal(part2(example), 0));
+// Set the expected answer and remove .skip when each case is ready.
+test.skip('part 1 example', async () => {
+  const { default: example } = await import('./example.txt');
+  assert.equal(part1(example), 0);
+});
+
+test.skip('part 1 input', async () => {
+  const { default: input } = await import('./input.txt');
+  assert.equal(part1(input), 0);
+});
+
+test.skip('part 2 example', async () => {
+  const { default: example } = await import('./example.txt');
+  assert.equal(part2(example), 0);
+});
+
+test.skip('part 2 input', async () => {
+  const { default: input } = await import('./input.txt');
+  assert.equal(part2(input), 0);
+});
 `);
   await writeFile(new URL('input.txt', dir), '');
   await writeFile(new URL('example.txt', dir), '');

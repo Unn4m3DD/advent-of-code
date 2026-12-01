@@ -35,4 +35,4 @@ Copy the puzzle's sample into `example.txt` and your personal input into `input.
 
 ## Tests
 
-`npm test` runs the example tests. They start skipped so you can work through the puzzle yourself. Replace expected values where needed and remove `.skip` when ready. Day 1 part 1 already has the published example answer. `npm run check` also checks TypeScript.
+`npm test` runs the puzzle tests. New days start with four skipped cases, one for each combination of puzzle part and input type (example or personal). Set the expected answer and remove `.skip` when each case is ready. `npm run check` also checks TypeScript.
