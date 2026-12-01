@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "day": "node --import ./scripts/register-text.mjs --import tsx scripts/run.ts",
+    "new": "tsx scripts/new.ts",
+    "test": "node --import ./scripts/register-text.mjs --import tsx --test src/*/day*/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
