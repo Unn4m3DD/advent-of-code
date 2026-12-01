@@ -21,23 +21,23 @@ export function part2(input: string): any {
 import { test } from 'node:test';
 import { part1, part2 } from './solution.ts';
 
-// Set the expected answer and remove .skip when each case is ready.
-test.skip('part 1 example', async () => {
+// Replace each placeholder 0 with the expected answer.
+test('part 1 example', async () => {
   const { default: example } = await import('./example.txt');
   assert.equal(part1(example), 0);
 });
 
-test.skip('part 1 input', async () => {
+test('part 1 input', async () => {
   const { default: input } = await import('./input.txt');
   assert.equal(part1(input), 0);
 });
 
-test.skip('part 2 example', async () => {
+test('part 2 example', async () => {
   const { default: example } = await import('./example.txt');
   assert.equal(part2(example), 0);
 });
 
-test.skip('part 2 input', async () => {
+test('part 2 input', async () => {
   const { default: input } = await import('./input.txt');
   assert.equal(part2(input), 0);
 });
