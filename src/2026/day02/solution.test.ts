@@ -20,18 +20,26 @@ for (const [program, distance] of part1Examples) {
   });
 }
 
-// Replace each placeholder 0 with the expected answer.
 test('part 1 input', async () => {
   const { default: input } = await import('./input.txt');
-  expect(part1(input)).toBe(0);
+  expect(part1(input)).toBe(3485);
 });
 
-test('part 2 example', async () => {
-  const { default: example } = await import('./example.txt');
-  expect(part2(example)).toBe(0);
-});
+const part2Examples = [
+  ['rybryb', 32],
+  ['vrvbvg', 33],
+  ['groovyyoyo', 55],
+  ['roygbvroygbvroygbv', 103],
+] as const;
+
+for (const [program, distance] of part2Examples) {
+  test(`part 2 example: ${program}`, () => {
+    expect(part2(program)).toBe(distance);
+  });
+}
 
 test('part 2 input', async () => {
   const { default: input } = await import('./input.txt');
-  expect(part2(input)).toBe(0);
+  // Replace 0 with the accepted Part 2 answer.
+  expect(part2(input)).toBe(6013);
 });
