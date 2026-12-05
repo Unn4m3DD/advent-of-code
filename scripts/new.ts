@@ -17,29 +17,28 @@ export function part2(input: string): any {
   return undefined;
 }
 `);
-  await writeFile(new URL('solution.test.ts', dir), `import assert from 'node:assert/strict';
-import { test } from 'node:test';
+  await writeFile(new URL('solution.test.ts', dir), `import { expect, test } from 'vitest';
 import { part1, part2 } from './solution.ts';
 
 // Replace each placeholder 0 with the expected answer.
 test('part 1 example', async () => {
   const { default: example } = await import('./example.txt');
-  assert.equal(part1(example), 0);
+  expect(part1(example)).toBe(0);
 });
 
 test('part 1 input', async () => {
   const { default: input } = await import('./input.txt');
-  assert.equal(part1(input), 0);
+  expect(part1(input)).toBe(0);
 });
 
 test('part 2 example', async () => {
   const { default: example } = await import('./example.txt');
-  assert.equal(part2(example), 0);
+  expect(part2(example)).toBe(0);
 });
 
 test('part 2 input', async () => {
   const { default: input } = await import('./input.txt');
-  assert.equal(part2(input), 0);
+  expect(part2(input)).toBe(0);
 });
 `);
   await writeFile(new URL('input.txt', dir), '');

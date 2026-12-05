@@ -8,13 +8,14 @@
   "scripts": {
     "day": "node --import ./scripts/register-text.mjs --import tsx scripts/run.ts",
     "new": "tsx scripts/new.ts",
-    "test": "node --import ./scripts/register-text.mjs --import tsx --test src/*/day*/*.test.ts",
+    "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck && npm test"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
   }
 }

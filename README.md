@@ -31,8 +31,8 @@ npm run day -- 1 --year 2025 --example
 
 This creates `solution.ts`, `solution.test.ts`, `example.txt`, and `input.txt`. Existing days are never overwritten. The default year is 2026; use `--year` for other years.
 
-For each new day, copy the puzzle's sample into `example.txt` and your personal input into `input.txt`.
+For each new day, copy the puzzle's sample into `example.txt` and your personal input into `input.txt`. Save both files without a final newline.
 
 ## Tests
 
-`npm test` runs all four cases for each day, one for each combination of puzzle part and input type (example or personal). New cases fail until you implement the solutions and fill in the expected answers. `npm run check` also checks TypeScript.
+`npm test` runs the puzzle tests once with Vitest. New days start with four tests, one for each combination of puzzle part and input type (example or personal). New cases fail until you implement the solutions and fill in the expected answers. `npm run check` also checks TypeScript.
